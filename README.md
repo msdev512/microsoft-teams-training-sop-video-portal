@@ -1,10 +1,7 @@
 # Microsoft Teams Training & SOP Video Portal
 
-<!-- Add assets/project-thumbnail.png and remove these comment markers.
-<p align="center"><img src="assets/project-thumbnail.png" alt="Microsoft Teams Training and SOP Video Portal" width="900"></p>
--->
-
 A centralized Microsoft Teams portal for delivering SOP videos, role-based learning content and operational guidance directly inside employees' daily workspace.
+<p align="center"><img src="assets/ThumbnailMCRTeam2.png" alt="Microsoft Teams Training and SOP Video Portal" width="900"></p>
 
 > **Portfolio notice:** This sanitized case study excludes client names, tenant details, employee identities, private training content and production configuration.
 
@@ -49,14 +46,8 @@ flowchart TD
 
 ## Screenshots
 
-Add sanitized images to `assets`, then remove the comments below.
-
-<!--
-![Training portal home](assets/portal-home.png)
-![SOP video library](assets/video-library.png)
-![Activity training view](assets/activity-view.png)
-![Teams portal experience](assets/teams-experience.png)
--->
+![Teams portal experience](assets/ThumbnailMCRTeam.png)
+![Training portal home](assets/TeamsView.png)
 
 ## Repository Structure
 
